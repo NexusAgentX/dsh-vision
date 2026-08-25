@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-vision
+      name: dsh-vision
+      config:
+        provider: vision-provider
+        model: vision-model
+        timeoutMs: 60000

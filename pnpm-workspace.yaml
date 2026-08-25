@@ -1,0 +1,5 @@
+autoInstallPeers: true
+nodeLinker: hoisted
+
+allowBuilds:
+  esbuild: true
